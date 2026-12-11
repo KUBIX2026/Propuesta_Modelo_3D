@@ -20,6 +20,10 @@ La **Versión 3** marca un giro conceptual hacia la **simplicidad constructiva y
 
 ![Modelo](Propuesta_Modelo_3D/propuesta_rotada.jpeg)
 
+Este es el plano general de la carcasa con sus cotas y vistas para revisar medidas y encajes antes de imprimir
+![Plano](Propuesta_Modelo_3D/Plano_general.jpeg)
+Plano general de la carcasa en vista isométrica y ortogonal con cotas en milímetros: base de 260,00 mm por 260,00 mm, altura total de 340,00 mm más 15,00 mm de patas inferiores (cuatro apoyos cilíndricos de Ø30,00 mm), ventana de 166,00 mm en la cara lateral y ranuras de ventilación tanto en la base como en la parte superior
+
 ---
 
 ## Resumen del Modelo 3D Base
