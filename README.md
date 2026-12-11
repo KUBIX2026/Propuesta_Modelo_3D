@@ -1,6 +1,6 @@
 #  MODEL_3D (Propuesta Abierta)
 
-![Portada](Propuesta_Modelo_3D/propuesta_rotada.jpeg)
+![Portada](Propuesta_Modelo_3D/propuesta_corte.jpeg)
 
 [**📁 Abrir carpeta: Modelo V3**](https://github.com/KUBIX2026/Propuesta_Modelo_3D/tree/main/Propuesta_Modelo_3D/Proyecto_3)
 
