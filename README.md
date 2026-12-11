@@ -2,7 +2,7 @@
 
 ![Portada](Propuesta_Modelo_3D/PortadaPropuesta.png)
 
-[**📁 Abrir carpeta: Modelo V2**](https://github.com/KUBIX2026/Propuesta_Modelo_3D/tree/main/Propuesta_Modelo_3D/Proyecto_3)
+[**📁 Abrir carpeta: Modelo V3**](https://github.com/KUBIX2026/Propuesta_Modelo_3D/tree/main/Propuesta_Modelo_3D/Proyecto_3)
 
 
 **Estado:** 🟢 Para Corte | **Fase:** 1 (Modelado Conceptual)
