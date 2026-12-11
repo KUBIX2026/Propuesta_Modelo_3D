@@ -1,6 +1,6 @@
 #  MODEL_3D (Propuesta Abierta)
 
-![Portada](Propuesta_Modelo_3D/PortadaPropuesta.png)
+![Portada](Propuesta_Modelo_3D/propuesta_rotada.jpeg)
 
 [**📁 Abrir carpeta: Modelo V3**](https://github.com/KUBIX2026/Propuesta_Modelo_3D/tree/main/Propuesta_Modelo_3D/Proyecto_3)
 
@@ -16,6 +16,9 @@ La **Versión 3** marca un giro conceptual hacia la **simplicidad constructiva y
 - **Diseño pensado para la impresión 3D:** Reducir la complejidad geométrica de cada pieza busca favorecer una impresión más limpia y controlada, disminuyendo dificultades de fabricación y facilitando el montaje físico.
 - **Reajuste de escala y proporción:** La actualización en las dimensiones de las pantallas y del modelo completo responde a la búsqueda de un conjunto más coherente con la nueva lógica modular y con el espacio real que exige el hardware.
 - **Planos como lenguaje común:** Mejorar los planos de impresión convierte el modelo 3D en una guía clara para fabricar cada pieza con criterio compartido, acercando la propuesta conceptual a una ejecución física ordenada.
+
+
+![Modelo](Propuesta_Modelo_3D/propuesta_rotada.jpeg)
 
 ---
 
