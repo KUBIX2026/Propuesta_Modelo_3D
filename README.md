@@ -2,9 +2,20 @@
 
 ![Portada](Propuesta_Modelo_3D/PortadaPropuesta.png)
 
-**Estado:** 🟡 En Revisión por el Equipo | **Fase:** 1 (Modelado Conceptual)
+[**📁 Abrir carpeta: Modelo V2**](https://github.com/KUBIX2026/Propuesta_Modelo_3D/tree/main/Propuesta_Modelo_3D/Proyecto_3)
 
-Este documento presenta una propuesta arquitectónica y de diseño inicial para la nueva consola de videojuegos. El objetivo de este repositorio es proporcionar el primer modelo 3D conceptual (carcasa externa y distribución espacial) para que todos los miembros del grupo puedan inspeccionarlo, proponer modificaciones y llegar a un acuerdo técnico antes de pasar a la fase de prototipado físico e integración electrónica.
+
+**Estado:** 🟢 Para Corte | **Fase:** 1 (Modelado Conceptual)
+
+## Versión de los modelos #3 (`V3`) — Enfoque Modular y Fabricación
+
+La **Versión 3** marca un giro conceptual hacia la **simplicidad constructiva y la modularidad**. Si las etapas anteriores exploraron la forma general de la consola y la adaptación a pantallas de paso **P2**, esta versión replantea el cómo se construye el objeto: pasar de un volumen monolítico y complejo a un **sistema de piezas simples que se ensamblan entre sí como bloques tipo LEGO**.
+
+### Principios de Diseño de la V3
+- **Modularidad como método de armado:** Pensar la carcasa y su estructura como unidades encajables permite construir, probar, reemplazar o ajustar partes específicas sin comprometer todo el conjunto.
+- **Diseño pensado para la impresión 3D:** Reducir la complejidad geométrica de cada pieza busca favorecer una impresión más limpia y controlada, disminuyendo dificultades de fabricación y facilitando el montaje físico.
+- **Reajuste de escala y proporción:** La actualización en las dimensiones de las pantallas y del modelo completo responde a la búsqueda de un conjunto más coherente con la nueva lógica modular y con el espacio real que exige el hardware.
+- **Planos como lenguaje común:** Mejorar los planos de impresión convierte el modelo 3D en una guía clara para fabricar cada pieza con criterio compartido, acercando la propuesta conceptual a una ejecución física ordenada.
 
 ---
 
